@@ -189,7 +189,7 @@ final class Transaction
      */
     public function validate(): void
     {
-        if ($this->account === null) {
+        if (!$this->account instanceof Account) {
             throw new DomainException('Mandatory field: account');
         }
 
